@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write # dispatch ci.yml after a sync push
 
 jobs:
   sync:
