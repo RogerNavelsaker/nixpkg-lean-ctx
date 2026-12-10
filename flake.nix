@@ -29,19 +29,19 @@
         upstreamSrc = pkgs.fetchFromGitHub {
           owner = "yvgude";
           repo = "lean-ctx";
-          rev = "2255088a9c2663d51b2febad9f664b54a19e6718";
-          hash = "sha256-tA+YaxH4tab/WHMxBL9UopVzMiBJbEkUAId3FTHPn1Y=";
+          rev = "0c60f094dc3e0d165f1b088804ab7e4e7881f792";
+          hash = "sha256-qCrOUQGT3Wa7QHHlK4h39lU/xVmYEXrlFjfKTxd797k=";
         };
       in
       {
         packages.default = pkgs.rustPlatform.buildRustPackage {
           pname = "lean-ctx";
-          version = "3.12.16";
+          version = "3.12.17";
 
           src = upstreamSrc;
           sourceRoot = "${upstreamSrc.name}/rust";
 
-          cargoHash = "sha256-HIc6a47xYd2C4VOERl4GiXllSb9fD0XUSB/E+/iG8Pk=";
+          cargoHash = "sha256-et4dx9EA8riScv20DsSFY++6fXTSPQeOfYi2GiC6tsM=";
 
           nativeBuildInputs = [ pkgs.pkg-config pkgs.perl pkgs.cmake ];
           buildInputs = [ pkgs.openssl pkgs.zlib pkgs.zstd pkgs.sqlite ];
