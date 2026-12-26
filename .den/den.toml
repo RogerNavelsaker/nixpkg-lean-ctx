@@ -1,0 +1,2 @@
+include = ["/workspace/common/main"]
+packages = ["nx.git", "nx.curl", "nx.jq", "nx.ripgrep"]
